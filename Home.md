@@ -8,7 +8,7 @@ Instead of using pull and push commands in the command line we can use Github de
 
 # Github shell
 
-
+Git shell is a command directory, it helps to run interactively without any arguments
 ![zenhub](https://github.com/Madhukar1268/icp1/blob/master/documentation/github11.PNG)
 
 # Web storm

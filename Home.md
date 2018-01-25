@@ -6,10 +6,17 @@ Instead of using pull and push commands in the command line we can use Github de
 
 ![github pic](https://github.com/Madhukar1268/icp1/blob/master/documentation/github11.PNG)
 
-# Github shell
+# Git shell
 
 Git shell is a command directory, it helps to run interactively without any arguments
+
 ![zenhub](https://github.com/Madhukar1268/icp1/blob/master/documentation/github11.PNG)
+
+# creatley
+
+It is a online tool ,it helps in creating ,sharing and combine with various data diagrams. It helps to draw the data diagrams quickly.
+
+https://github.com/Madhukar1268/haaa/blob/master/creatley.PNG
 
 # Web storm
 

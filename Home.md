@@ -10,7 +10,7 @@ Instead of using pull and push commands in the command line we can use Github de
 
 Git shell is a command directory, it helps to run interactively without any arguments
 
-![zenhub](https://github.com/Madhukar1268/icp1/blob/master/documentation/github11.PNG)
+https://github.com/Madhukar1268/madhu/blob/master/git%20desktop.PNG
 
 # creatley
 
